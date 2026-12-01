@@ -1,7 +1,7 @@
 ---
 title: Package Manager Workflow
 description: Interactive p5.js MicroSim for package manager workflow.
-image: /sims/package-manager-workflow/package-manager-workflow.png
+image: sims/package-manager-workflow/package-manager-workflow.png
 og:image: /sims/package-manager-workflow/package-manager-workflow.png
 twitter:image: /sims/package-manager-workflow/package-manager-workflow.png
 social:

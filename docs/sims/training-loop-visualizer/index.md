@@ -1,7 +1,7 @@
 ---
 title: Training Loop Visualizer
 description: Step through the five lines of a PyTorch training loop on a one-neuron model and watch the weight, bias, gradients, and loss change after each line.
-image: /sims/training-loop-visualizer/training-loop-visualizer.png
+image: sims/training-loop-visualizer/training-loop-visualizer.png
 og:image: /sims/training-loop-visualizer/training-loop-visualizer.png
 twitter:image: /sims/training-loop-visualizer/training-loop-visualizer.png
 social:

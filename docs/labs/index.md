@@ -2,7 +2,7 @@
 
 ## Load CSV Data Into A Python Dataframe
 
-[Go to Lab 1](./01-dataframes/index.md)
+[Go to Lab 1](./01-dataframe/index.md)
 
 ## Explore Data
 

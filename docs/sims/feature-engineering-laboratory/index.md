@@ -1,7 +1,7 @@
 ---
 title: Feature Engineering Laboratory
 description: Build new features from five raw housing columns with a product, ratio, sum, difference, square, or log, preview each one, and see the real change in cross-validated R squared when it joins a linear regression model.
-image: /sims/feature-engineering-laboratory/feature-engineering-laboratory.png
+image: sims/feature-engineering-laboratory/feature-engineering-laboratory.png
 og:image: /sims/feature-engineering-laboratory/feature-engineering-laboratory.png
 twitter:image: /sims/feature-engineering-laboratory/feature-engineering-laboratory.png
 social:

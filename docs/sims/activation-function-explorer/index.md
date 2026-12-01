@@ -1,7 +1,7 @@
 ---
 title: Activation Function Explorer
 description: Choose an activation function, move the input along its curve, and read the output and gradient to see where gradients vanish or die and why a network needs a non-linear activation.
-image: /sims/activation-function-explorer/activation-function-explorer.png
+image: sims/activation-function-explorer/activation-function-explorer.png
 og:image: /sims/activation-function-explorer/activation-function-explorer.png
 twitter:image: /sims/activation-function-explorer/activation-function-explorer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Transformation Gallery
 description: Compare six common transformations on synthetic data, study the before and after plots of each one, tune the Box-Cox lambda, and add zeros and negative values to see where each transformation is undefined.
-image: /sims/transformation-gallery/transformation-gallery.png
+image: sims/transformation-gallery/transformation-gallery.png
 og:image: /sims/transformation-gallery/transformation-gallery.png
 twitter:image: /sims/transformation-gallery/transformation-gallery.png
 social:

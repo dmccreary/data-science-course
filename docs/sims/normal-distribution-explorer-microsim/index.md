@@ -1,7 +1,7 @@
 ---
 title: Normal Distribution Explorer MicroSim
 description: Set the mean and standard deviation of a normal distribution and read the intervals that hold 68, 95, and 99.7 percent of the values.
-image: /sims/normal-distribution-explorer-microsim/normal-distribution-explorer-microsim.png
+image: sims/normal-distribution-explorer-microsim/normal-distribution-explorer-microsim.png
 og:image: /sims/normal-distribution-explorer-microsim/normal-distribution-explorer-microsim.png
 twitter:image: /sims/normal-distribution-explorer-microsim/normal-distribution-explorer-microsim.png
 social:

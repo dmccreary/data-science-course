@@ -1,7 +1,7 @@
 ---
 title: Multiple Regression Anatomy
 description: Move sliders for square feet, bedrooms, and age and watch the intercept and each coefficient-times-feature term add up to a predicted house price.
-image: /sims/multiple-regression-anatomy/multiple-regression-anatomy.png
+image: sims/multiple-regression-anatomy/multiple-regression-anatomy.png
 og:image: /sims/multiple-regression-anatomy/multiple-regression-anatomy.png
 twitter:image: /sims/multiple-regression-anatomy/multiple-regression-anatomy.png
 social:

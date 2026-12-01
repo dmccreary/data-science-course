@@ -1,7 +1,7 @@
 ---
 title: Data Science Hero's Journey
 description: An interactive circular visualization of the data science workflow presented as a hero's journey with seven stages from problem definition to communication.
-image: /sims/data-science-heros-journey/data-science-heros-journey.png
+image: sims/data-science-heros-journey/data-science-heros-journey.png
 og:image: /sims/data-science-heros-journey/data-science-heros-journey.png
 twitter:image: /sims/data-science-heros-journey/data-science-heros-journey.png
 social:

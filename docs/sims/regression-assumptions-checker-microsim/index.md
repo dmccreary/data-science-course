@@ -1,7 +1,7 @@
 ---
 title: Regression Assumptions Checker MicroSim
 description: Examine four coordinated diagnostic plots for five data sets, decide which regression assumption each one violates, and then reveal traffic-light checks for linearity, homoscedasticity, and normality of residuals.
-image: /sims/regression-assumptions-checker-microsim/regression-assumptions-checker-microsim.png
+image: sims/regression-assumptions-checker-microsim/regression-assumptions-checker-microsim.png
 og:image: /sims/regression-assumptions-checker-microsim/regression-assumptions-checker-microsim.png
 twitter:image: /sims/regression-assumptions-checker-microsim/regression-assumptions-checker-microsim.png
 social:

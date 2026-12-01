@@ -21,8 +21,8 @@ hide:
 | Chapter | Element Title | Status | Type | Bloom Levels | UI Elements | Difficulty | Recommended MicroSims |
 |---------|---------------|--------|------|--------------|-------------|------------|-----------------------|
 | 1 | [Chapter 1 Concept Mind Map](../chapters/01-intro-to-data-science/index.md#diagram-chapter-1-concept-mind-map) |  | Unknown | Not specified | 1 | Easy |  |
-| 1 | [Data Science Superpower Concept Map](../chapters/01-intro-to-data-science/index.md#diagram-data-science-superpower-concept-map) |  | Unknown | Not specified | 0 | Easy |  |
-| 1 | [Data Science Workflow Hero's Journey](../chapters/01-intro-to-data-science/index.md#diagram-data-science-workflow-heros-journey) |  | Unknown | Not specified | 0 | Easy |  |
+| 1 | [Data Science Superpower Concept Map](../chapters/01-intro-to-data-science/index.md#data-science-superpower-concept-map) |  | Unknown | Not specified | 0 | Easy |  |
+| 1 | [Data Science Workflow Hero's Journey](../chapters/01-intro-to-data-science/index.md#data-science-workflow-heros-journey) |  | Unknown | Not specified | 0 | Easy |  |
 | 1 | [Independent vs Dependent Variable MicroSim](../chapters/01-intro-to-data-science/index.md#diagram-independent-vs-dependent-variable-microsim) |  | Microsim | Not specified | 13 | Hard |  |
 | 1 | [Measurement Scales Pyramid](../chapters/01-intro-to-data-science/index.md#diagram-measurement-scales-pyramid) |  | Unknown | Not specified | 0 | Medium |  |
 | 1 | [Variable Types Decision Tree](../chapters/01-intro-to-data-science/index.md#diagram-variable-types-decision-tree) |  | Unknown | Not specified | 1 | Easy |  |

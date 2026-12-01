@@ -1,7 +1,7 @@
 ---
 title: Interactive Regression Builder MicroSim
 description: Build a data set by clicking, dragging, and double-clicking points and watch the least-squares line, its equation, the meaning of its slope and intercept, R squared, RMSE, a residual plot, and a prediction update after every change.
-image: /sims/interactive-regression-builder-microsim/interactive-regression-builder-microsim.png
+image: sims/interactive-regression-builder-microsim/interactive-regression-builder-microsim.png
 og:image: /sims/interactive-regression-builder-microsim/interactive-regression-builder-microsim.png
 twitter:image: /sims/interactive-regression-builder-microsim/interactive-regression-builder-microsim.png
 social:

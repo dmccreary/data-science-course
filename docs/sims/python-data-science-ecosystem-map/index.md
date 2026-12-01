@@ -1,7 +1,7 @@
 ---
 title: Python Data Science Ecosystem Map
 description: Interactive vis-network MicroSim for python data science ecosystem map.
-image: /sims/python-data-science-ecosystem-map/python-data-science-ecosystem-map.png
+image: sims/python-data-science-ecosystem-map/python-data-science-ecosystem-map.png
 og:image: /sims/python-data-science-ecosystem-map/python-data-science-ecosystem-map.png
 twitter:image: /sims/python-data-science-ecosystem-map/python-data-science-ecosystem-map.png
 social:

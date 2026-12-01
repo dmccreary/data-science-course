@@ -3,7 +3,7 @@
 ## Steps
 
 These steps assume you have setup your desktop using an IDE such as Visual Studio Code.
-See the [Setup Chapter](../chapters/00-setup/index.md) for details.
+See the [Setup Chapter](../../supplementary-content/conda-python-vscode-jupyter/index.md) for details.
 
 ### Step 1: Load the following dataset using your IDE such as Visual Studio Code
 

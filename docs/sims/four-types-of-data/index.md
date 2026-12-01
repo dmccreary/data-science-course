@@ -1,7 +1,9 @@
 ---
 title: Four Types of Data Science Data
 description: An interactive infographic describing the four main types of data in data science - image, sequence, table, and graph data
-image: four-types-of-data.png
+image: sims/four-types-of-data/four-types-of-data.png
+social:
+   cards: false
 quality_score: 70
 hide:
   - toc

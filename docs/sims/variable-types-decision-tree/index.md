@@ -48,4 +48,4 @@ Values that represent groups or categories where math operations are meaningless
 ## Related Concepts
 
 - [Data Types Overview](../../chapters/01-intro-to-data-science/)
-- [Descriptive Statistics](../../chapters/02-descriptive-statistics/)
+- [Descriptive Statistics](../../chapters/06-statistical-foundations/)

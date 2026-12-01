@@ -1,7 +1,7 @@
 ---
 title: Data Type Conversion Guide Infographic
 description: A clickable reference card of nine pandas type conversions, grouped as numeric, datetime, categorical, and string, each with a worked example and a pitfall to remember.
-image: /sims/data-type-conversion-guide-infographic/data-type-conversion-guide-infographic.png
+image: sims/data-type-conversion-guide-infographic/data-type-conversion-guide-infographic.png
 og:image: /sims/data-type-conversion-guide-infographic/data-type-conversion-guide-infographic.png
 twitter:image: /sims/data-type-conversion-guide-infographic/data-type-conversion-guide-infographic.png
 social:

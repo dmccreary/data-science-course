@@ -1,7 +1,7 @@
 ---
 title: Independent vs Dependent Variables
 description: An interactive scatter plot MicroSim that lets students experiment with changing an independent variable (study time) and observe how the dependent variable (test score) responds.
-image: /sims/independent-dependent-variables/independent-dependent-variables.png
+image: sims/independent-dependent-variables/independent-dependent-variables.png
 og:image: /sims/independent-dependent-variables/independent-dependent-variables.png
 twitter:image: /sims/independent-dependent-variables/independent-dependent-variables.png
 social:

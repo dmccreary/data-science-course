@@ -1,7 +1,9 @@
 ---
 title: Least Squares MicroSim
 description: An interactive simulation demonstrating how the least-squares algorithm works with sliders for controlling slope and intercept
-image: /sims/least-squares/least-squares.png
+image: sims/least-squares/least-squares.png
+social:
+   cards: false
 og:image: /sims/least-squares/least-squares.png
 twitter:image: /sims/least-squares/least-squares.png
 quality_score: 85

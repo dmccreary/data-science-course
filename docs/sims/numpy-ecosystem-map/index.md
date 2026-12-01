@@ -1,7 +1,7 @@
 ---
 title: NumPy Ecosystem Map
 description: Click through a hub-and-spoke map with NumPy at the center to read how seven data science libraries use NumPy arrays and the code that moves data between them.
-image: /sims/numpy-ecosystem-map/numpy-ecosystem-map.png
+image: sims/numpy-ecosystem-map/numpy-ecosystem-map.png
 og:image: /sims/numpy-ecosystem-map/numpy-ecosystem-map.png
 twitter:image: /sims/numpy-ecosystem-map/numpy-ecosystem-map.png
 social:

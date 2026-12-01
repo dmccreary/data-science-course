@@ -1,7 +1,7 @@
 ---
 title: Ridge vs Lasso Comparison
 description: Move one lambda for ridge and lasso models fitted to the same standardized data, compare their coefficient paths and bar charts, and judge which penalty suits each of three data sets with the help of cross-validation.
-image: /sims/ridge-vs-lasso-comparison/ridge-vs-lasso-comparison.png
+image: sims/ridge-vs-lasso-comparison/ridge-vs-lasso-comparison.png
 og:image: /sims/ridge-vs-lasso-comparison/ridge-vs-lasso-comparison.png
 twitter:image: /sims/ridge-vs-lasso-comparison/ridge-vs-lasso-comparison.png
 social:

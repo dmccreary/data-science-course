@@ -1,7 +1,7 @@
 ---
 title: Training Process Animator
 description: Step through gradient descent as it fits a line to study-hours data, and watch the weight, the bias, the gradients, and the training and validation error change at every iteration.
-image: /sims/training-process-animator/training-process-animator.png
+image: sims/training-process-animator/training-process-animator.png
 og:image: /sims/training-process-animator/training-process-animator.png
 twitter:image: /sims/training-process-animator/training-process-animator.png
 social:

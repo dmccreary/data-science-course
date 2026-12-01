@@ -20,7 +20,7 @@ areas:
 
 ## Level 2 Prompts
 
-- [Chapter Content Prompt](./chapter-contentt.md)
+- [Chapter Content Prompt](./chapter-content.md)
 - [FAQs Prompt](faqs.md)
 - [Glossary Prompt](./glossary.md)
 

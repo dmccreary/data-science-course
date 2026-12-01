@@ -1,7 +1,7 @@
 ---
 title: Neural Network Architecture Builder
 description: Build a fully connected neural network by adding layers and setting their sizes, and watch the diagram, the PyTorch nn.Sequential code, and the parameter count change together.
-image: /sims/neural-network-architecture-builder/neural-network-architecture-builder.png
+image: sims/neural-network-architecture-builder/neural-network-architecture-builder.png
 og:image: /sims/neural-network-architecture-builder/neural-network-architecture-builder.png
 twitter:image: /sims/neural-network-architecture-builder/neural-network-architecture-builder.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Feature Importance Explorer
 description: Rank five housing features by standardized coefficient, permutation importance, and drop-column importance, and find out why the three rankings disagree when features are correlated.
-image: /sims/feature-importance-explorer/feature-importance-explorer.png
+image: sims/feature-importance-explorer/feature-importance-explorer.png
 og:image: /sims/feature-importance-explorer/feature-importance-explorer.png
 twitter:image: /sims/feature-importance-explorer/feature-importance-explorer.png
 social:

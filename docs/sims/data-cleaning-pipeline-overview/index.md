@@ -1,7 +1,7 @@
 ---
 title: Data Cleaning Pipeline Overview
 description: Step through the eight stages of a data cleaning pipeline and watch a small messy table become analysis-ready, with the pandas code and the data quality report entry for each stage.
-image: /sims/data-cleaning-pipeline-overview/data-cleaning-pipeline-overview.png
+image: sims/data-cleaning-pipeline-overview/data-cleaning-pipeline-overview.png
 og:image: /sims/data-cleaning-pipeline-overview/data-cleaning-pipeline-overview.png
 twitter:image: /sims/data-cleaning-pipeline-overview/data-cleaning-pipeline-overview.png
 social:

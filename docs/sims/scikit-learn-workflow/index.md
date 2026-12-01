@@ -1,7 +1,7 @@
 ---
 title: Scikit-learn Workflow
 description: Step through the six-step scikit-learn pattern of import, prepare data, create, fit, predict, and evaluate on the chapter's study-hours data, choose the value to predict for, and switch on the single-brackets mistake to see where the script fails.
-image: /sims/scikit-learn-workflow/scikit-learn-workflow.png
+image: sims/scikit-learn-workflow/scikit-learn-workflow.png
 og:image: /sims/scikit-learn-workflow/scikit-learn-workflow.png
 twitter:image: /sims/scikit-learn-workflow/scikit-learn-workflow.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Residual Pattern Detective
 description: Study four unlabeled residual plots, decide what each one says about a linear model, and get feedback on your diagnosis.
-image: /sims/residual-pattern-detective/residual-pattern-detective.png
+image: sims/residual-pattern-detective/residual-pattern-detective.png
 og:image: /sims/residual-pattern-detective/residual-pattern-detective.png
 twitter:image: /sims/residual-pattern-detective/residual-pattern-detective.png
 social:

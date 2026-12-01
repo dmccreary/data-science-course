@@ -1,7 +1,9 @@
 ---
 title: Book Generation Workflow
 description: Interactive visualization showing the workflow for generating intelligent textbooks
-image: book-gen-workflow.png
+image: sims/book-gen-workflow/book-gen-workflow.png
+social:
+   cards: false
 quality_score: 68
 hide:
   - toc

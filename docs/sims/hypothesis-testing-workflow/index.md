@@ -1,7 +1,7 @@
 ---
 title: Hypothesis Testing Workflow
 description: Step through the flowchart of a hypothesis test with a coin-flip example, set the number of heads and the significance level, and see which decision the p-value leads to.
-image: /sims/hypothesis-testing-workflow/hypothesis-testing-workflow.png
+image: sims/hypothesis-testing-workflow/hypothesis-testing-workflow.png
 og:image: /sims/hypothesis-testing-workflow/hypothesis-testing-workflow.png
 twitter:image: /sims/hypothesis-testing-workflow/hypothesis-testing-workflow.png
 social:

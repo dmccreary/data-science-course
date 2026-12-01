@@ -1,7 +1,7 @@
 ---
 title: Measurement Scales Pyramid
 description: An interactive pyramid visualization showing the four measurement scales (Nominal, Ordinal, Interval, Ratio) and what operations each allows.
-image: /sims/measurement-scales-pyramid/measurement-scales-pyramid.png
+image: sims/measurement-scales-pyramid/measurement-scales-pyramid.png
 og:image: /sims/measurement-scales-pyramid/measurement-scales-pyramid.png
 twitter:image: /sims/measurement-scales-pyramid/measurement-scales-pyramid.png
 social:

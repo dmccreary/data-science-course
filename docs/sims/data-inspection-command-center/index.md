@@ -1,7 +1,7 @@
 ---
 title: Data Inspection Command Center
 description: Choose a pandas inspection command and read its output for an eight-row DataFrame, with the cells the command used highlighted.
-image: /sims/data-inspection-command-center/data-inspection-command-center.png
+image: sims/data-inspection-command-center/data-inspection-command-center.png
 og:image: /sims/data-inspection-command-center/data-inspection-command-center.png
 twitter:image: /sims/data-inspection-command-center/data-inspection-command-center.png
 social:

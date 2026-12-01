@@ -1,7 +1,7 @@
 ---
 title: Data Selection Playground MicroSim
 description: Practice four ways to select data from a pandas DataFrame (columns, rows by position, rows by label, and a Boolean filter) and see the code, the selected cells, and the result update together.
-image: /sims/data-selection-playground-microsim/data-selection-playground-microsim.png
+image: sims/data-selection-playground-microsim/data-selection-playground-microsim.png
 og:image: /sims/data-selection-playground-microsim/data-selection-playground-microsim.png
 twitter:image: /sims/data-selection-playground-microsim/data-selection-playground-microsim.png
 social:

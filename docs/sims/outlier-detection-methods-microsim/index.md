@@ -1,7 +1,7 @@
 ---
 title: Outlier Detection Methods MicroSim
 description: Apply the Z-score rule and the IQR rule to the same data, move the two thresholds, and see which points each rule flags and where the rules disagree.
-image: /sims/outlier-detection-methods-microsim/outlier-detection-methods-microsim.png
+image: sims/outlier-detection-methods-microsim/outlier-detection-methods-microsim.png
 og:image: /sims/outlier-detection-methods-microsim/outlier-detection-methods-microsim.png
 twitter:image: /sims/outlier-detection-methods-microsim/outlier-detection-methods-microsim.png
 social:

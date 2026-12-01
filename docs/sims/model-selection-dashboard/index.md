@@ -1,7 +1,7 @@
 ---
 title: Model Selection Dashboard
 description: Train polynomial models of different degrees, compare their cross-validation scores, declare a winner, and only then unlock the test set to check your choice.
-image: /sims/model-selection-dashboard/model-selection-dashboard.png
+image: sims/model-selection-dashboard/model-selection-dashboard.png
 og:image: /sims/model-selection-dashboard/model-selection-dashboard.png
 twitter:image: /sims/model-selection-dashboard/model-selection-dashboard.png
 social:

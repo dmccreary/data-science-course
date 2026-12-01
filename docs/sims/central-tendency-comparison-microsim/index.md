@@ -1,7 +1,7 @@
 ---
 title: Central Tendency Comparison MicroSim
 description: Drag the dots of a dot plot and add outliers to see how the mean, the median, and the mode each respond to the same change in the data.
-image: /sims/central-tendency-comparison-microsim/central-tendency-comparison-microsim.png
+image: sims/central-tendency-comparison-microsim/central-tendency-comparison-microsim.png
 og:image: /sims/central-tendency-comparison-microsim/central-tendency-comparison-microsim.png
 twitter:image: /sims/central-tendency-comparison-microsim/central-tendency-comparison-microsim.png
 social:

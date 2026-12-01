@@ -1,7 +1,7 @@
 ---
 title: Visualization Library Comparison
 description: Compare Matplotlib, Seaborn, and Plotly side by side, pick a need from a list to see which library fits and why, and view a typical chart of the same data in each library's default look.
-image: /sims/visualization-library-comparison/visualization-library-comparison.png
+image: sims/visualization-library-comparison/visualization-library-comparison.png
 og:image: /sims/visualization-library-comparison/visualization-library-comparison.png
 twitter:image: /sims/visualization-library-comparison/visualization-library-comparison.png
 social:

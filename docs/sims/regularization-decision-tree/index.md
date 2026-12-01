@@ -1,7 +1,7 @@
 ---
 title: Regularization Decision Tree
 description: Walk a decision tree with the facts of six modeling problems and choose between no penalty, ridge, lasso, and elastic net, with feedback on each choice.
-image: /sims/regularization-decision-tree/regularization-decision-tree.png
+image: sims/regularization-decision-tree/regularization-decision-tree.png
 og:image: /sims/regularization-decision-tree/regularization-decision-tree.png
 twitter:image: /sims/regularization-decision-tree/regularization-decision-tree.png
 social:

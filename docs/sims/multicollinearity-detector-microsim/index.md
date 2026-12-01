@@ -1,7 +1,7 @@
 ---
 title: Multicollinearity Detector MicroSim
 description: Raise the correlation between square feet and rooms, read the correlation matrix and each feature's variance inflation factor, and watch the coefficient confidence intervals widen while R-squared barely moves.
-image: /sims/multicollinearity-detector-microsim/multicollinearity-detector-microsim.png
+image: sims/multicollinearity-detector-microsim/multicollinearity-detector-microsim.png
 og:image: /sims/multicollinearity-detector-microsim/multicollinearity-detector-microsim.png
 twitter:image: /sims/multicollinearity-detector-microsim/multicollinearity-detector-microsim.png
 social:

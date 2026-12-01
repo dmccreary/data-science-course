@@ -1,7 +1,7 @@
 ---
 title: Plotly Interactive Features MicroSim
 description: Practice the eight interactive features of a real Plotly chart (hover, zoom, pan, box select, lasso select, reset, download, and legend toggling) while a tracker ticks off each one as you use it.
-image: /sims/plotly-interactive-features-microsim/plotly-interactive-features-microsim.png
+image: sims/plotly-interactive-features-microsim/plotly-interactive-features-microsim.png
 og:image: /sims/plotly-interactive-features-microsim/plotly-interactive-features-microsim.png
 twitter:image: /sims/plotly-interactive-features-microsim/plotly-interactive-features-microsim.png
 social:

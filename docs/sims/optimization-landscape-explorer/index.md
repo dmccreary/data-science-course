@@ -1,7 +1,7 @@
 ---
 title: Optimization Landscape Explorer
 description: Predict where gradient descent will stop on a cost curve with several valleys, run it from starting points you choose, and compare how often plain descent and momentum reach the global minimum.
-image: /sims/optimization-landscape-explorer/optimization-landscape-explorer.png
+image: sims/optimization-landscape-explorer/optimization-landscape-explorer.png
 og:image: /sims/optimization-landscape-explorer/optimization-landscape-explorer.png
 twitter:image: /sims/optimization-landscape-explorer/optimization-landscape-explorer.png
 social:

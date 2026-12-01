@@ -1,7 +1,7 @@
 ---
 title: Data Loading Workflow
 description: Step through what pd.read_csv() does to a small CSV file, from raw text on disk to a typed DataFrame in memory, with the common error at each stage.
-image: /sims/data-loading-workflow/data-loading-workflow.png
+image: sims/data-loading-workflow/data-loading-workflow.png
 og:image: /sims/data-loading-workflow/data-loading-workflow.png
 twitter:image: /sims/data-loading-workflow/data-loading-workflow.png
 social:

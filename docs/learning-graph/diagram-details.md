@@ -14,13 +14,13 @@
 - **UI Elements:** 1
 - **Difficulty:** Easy
 
-### [Data Science Superpower Concept Map](../chapters/01-intro-to-data-science/index.md#diagram-data-science-superpower-concept-map)
+### [Data Science Superpower Concept Map](../chapters/01-intro-to-data-science/index.md#data-science-superpower-concept-map)
 - **Type:** Unknown
 - **Bloom's Taxonomy:** Not specified
 - **UI Elements:** 0
 - **Difficulty:** Easy
 
-### [Data Science Workflow Hero's Journey](../chapters/01-intro-to-data-science/index.md#diagram-data-science-workflow-heros-journey)
+### [Data Science Workflow Hero's Journey](../chapters/01-intro-to-data-science/index.md#data-science-workflow-heros-journey)
 - **Type:** Unknown
 - **Bloom's Taxonomy:** Not specified
 - **UI Elements:** 0

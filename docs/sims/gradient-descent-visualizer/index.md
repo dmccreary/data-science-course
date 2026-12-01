@@ -1,7 +1,7 @@
 ---
 title: Gradient Descent Visualizer
 description: Take gradient descent steps on a contour map of a cost function, read the gradient and the next position at each step, and change the learning rate to see slow progress, zigzag, and divergence.
-image: /sims/gradient-descent-visualizer/gradient-descent-visualizer.png
+image: sims/gradient-descent-visualizer/gradient-descent-visualizer.png
 og:image: /sims/gradient-descent-visualizer/gradient-descent-visualizer.png
 twitter:image: /sims/gradient-descent-visualizer/gradient-descent-visualizer.png
 social:

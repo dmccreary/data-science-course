@@ -1,7 +1,7 @@
 ---
 title: Regression Line Anatomy
 description: Hover over or click the five numbered parts of a fitted regression line (intercept, slope, predicted value, actual value, and residual) to read what each one means and see its value for ten students.
-image: /sims/regression-line-anatomy/regression-line-anatomy.png
+image: sims/regression-line-anatomy/regression-line-anatomy.png
 og:image: /sims/regression-line-anatomy/regression-line-anatomy.png
 twitter:image: /sims/regression-line-anatomy/regression-line-anatomy.png
 social:

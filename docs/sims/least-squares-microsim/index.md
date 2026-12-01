@@ -1,7 +1,7 @@
 ---
 title: Least Squares MicroSim
 description: Move a line with slope and intercept sliders and watch each residual, its square, and the sum of squared errors change, then reveal the least-squares line that makes the total area of the squares as small as possible.
-image: /sims/least-squares-microsim/least-squares-microsim.png
+image: sims/least-squares-microsim/least-squares-microsim.png
 og:image: /sims/least-squares-microsim/least-squares-microsim.png
 twitter:image: /sims/least-squares-microsim/least-squares-microsim.png
 social:

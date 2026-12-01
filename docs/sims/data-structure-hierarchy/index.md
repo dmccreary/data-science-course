@@ -1,7 +1,7 @@
 ---
 title: Data Structure Hierarchy
 description: Interactive p5.js MicroSim for data structure hierarchy.
-image: /sims/data-structure-hierarchy/data-structure-hierarchy.png
+image: sims/data-structure-hierarchy/data-structure-hierarchy.png
 og:image: /sims/data-structure-hierarchy/data-structure-hierarchy.png
 twitter:image: /sims/data-structure-hierarchy/data-structure-hierarchy.png
 social:

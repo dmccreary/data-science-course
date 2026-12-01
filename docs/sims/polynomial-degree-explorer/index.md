@@ -1,7 +1,7 @@
 ---
 title: Polynomial Degree Explorer
 description: Set the degree of a polynomial fit for five data shapes and several noise levels, watch the fitted curve and its uncertainty band, and judge which degree gives the lowest expected test error by reading how the error splits into noise, bias, and variance.
-image: /sims/polynomial-degree-explorer/polynomial-degree-explorer.png
+image: sims/polynomial-degree-explorer/polynomial-degree-explorer.png
 og:image: /sims/polynomial-degree-explorer/polynomial-degree-explorer.png
 twitter:image: /sims/polynomial-degree-explorer/polynomial-degree-explorer.png
 social:

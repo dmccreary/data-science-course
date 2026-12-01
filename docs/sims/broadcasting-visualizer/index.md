@@ -1,7 +1,7 @@
 ---
 title: Broadcasting Visualizer
 description: Choose the shapes of two arrays and an operation to see how NumPy stretches the smaller array to match the larger one, and which pairs of shapes cannot be combined.
-image: /sims/broadcasting-visualizer/broadcasting-visualizer.png
+image: sims/broadcasting-visualizer/broadcasting-visualizer.png
 og:image: /sims/broadcasting-visualizer/broadcasting-visualizer.png
 twitter:image: /sims/broadcasting-visualizer/broadcasting-visualizer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Error Types Visualizer
 description: Fit a polynomial of adjustable degree to training points, compare its training error with its error on unseen test points, judge whether it is underfitting or overfitting, and then reveal the diagnosis.
-image: /sims/error-types-visualizer/error-types-visualizer.png
+image: sims/error-types-visualizer/error-types-visualizer.png
 og:image: /sims/error-types-visualizer/error-types-visualizer.png
 twitter:image: /sims/error-types-visualizer/error-types-visualizer.png
 social:

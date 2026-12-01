@@ -1,7 +1,7 @@
 ---
 title: Multiple Regression Pipeline
 description: Step through the ten stages of a multiple regression workflow on 500 simulated houses, follow the shape of the data from stage to stage, and read the real result and the most common mistake at each stage.
-image: /sims/multiple-regression-pipeline/multiple-regression-pipeline.png
+image: sims/multiple-regression-pipeline/multiple-regression-pipeline.png
 og:image: /sims/multiple-regression-pipeline/multiple-regression-pipeline.png
 twitter:image: /sims/multiple-regression-pipeline/multiple-regression-pipeline.png
 social:

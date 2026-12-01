@@ -1,7 +1,7 @@
 ---
 title: NumPy Array vs Python List
 description: Step through doubling five numbers to see why a Python list of scattered objects is processed one element at a time while a NumPy array is one block of values handled in a single call.
-image: /sims/numpy-array-vs-python-list/numpy-array-vs-python-list.png
+image: sims/numpy-array-vs-python-list/numpy-array-vs-python-list.png
 og:image: /sims/numpy-array-vs-python-list/numpy-array-vs-python-list.png
 twitter:image: /sims/numpy-array-vs-python-list/numpy-array-vs-python-list.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Metrics Comparison MicroSim
 description: Drag data points or add outliers to a scatter plot and compare how MAE, MSE, RMSE, and R-squared respond to the same prediction errors.
-image: /sims/metrics-comparison-microsim/metrics-comparison-microsim.png
+image: sims/metrics-comparison-microsim/metrics-comparison-microsim.png
 og:image: /sims/metrics-comparison-microsim/metrics-comparison-microsim.png
 twitter:image: /sims/metrics-comparison-microsim/metrics-comparison-microsim.png
 social:

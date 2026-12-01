@@ -1,7 +1,7 @@
 ---
 title: Missing Value Detection MicroSim
 description: Count the missing values that isnull() will find in a column of a small DataFrame, check your answer, and reveal the hidden missing values that pandas does not detect.
-image: /sims/missing-value-detection-microsim/missing-value-detection-microsim.png
+image: sims/missing-value-detection-microsim/missing-value-detection-microsim.png
 og:image: /sims/missing-value-detection-microsim/missing-value-detection-microsim.png
 twitter:image: /sims/missing-value-detection-microsim/missing-value-detection-microsim.png
 social:

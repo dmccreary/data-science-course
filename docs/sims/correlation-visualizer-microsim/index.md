@@ -1,7 +1,7 @@
 ---
 title: Correlation Visualizer MicroSim
 description: Set the correlation of a scatter plot, switch to curved patterns, and drag points to see how Pearson r, R squared, and Spearman rank correlation respond.
-image: /sims/correlation-visualizer-microsim/correlation-visualizer-microsim.png
+image: sims/correlation-visualizer-microsim/correlation-visualizer-microsim.png
 og:image: /sims/correlation-visualizer-microsim/correlation-visualizer-microsim.png
 twitter:image: /sims/correlation-visualizer-microsim/correlation-visualizer-microsim.png
 social:

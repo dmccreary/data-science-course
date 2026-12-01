@@ -1,7 +1,7 @@
 ---
 title: Plotly Code Pattern Reference
 description: A clickable Plotly Express reference card covering chart functions, essential parameters, layout settings, saving options, and templates, with a quiz mode for recall practice.
-image: /sims/plotly-code-pattern-reference/plotly-code-pattern-reference.png
+image: sims/plotly-code-pattern-reference/plotly-code-pattern-reference.png
 og:image: /sims/plotly-code-pattern-reference/plotly-code-pattern-reference.png
 twitter:image: /sims/plotly-code-pattern-reference/plotly-code-pattern-reference.png
 social:

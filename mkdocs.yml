@@ -26,13 +26,14 @@ nav:
     - 11. Non-linear Models: chapters/11-nonlinear-models-regularization/index.md
     - 12.Intro to Machine Learning: chapters/12-intro-to-machine-learning/index.md
     - 13. Neural Networks and PyTorch: chapters/13-neural-networks-pytorch/index.md
-  
+    - 14. Capstone Project: chapters/14-capstone-project/index.md
+
   - Supplementary Content:
     - Overview: supplementary-content/index.md
     - Developer Env Setup: supplementary-content/conda-python-vscode-jupyter/index.md
     - Global Healthcare Costs Lab: supplementary-content/global-healthcare-costs/index.md
-    - Data Exploration: chapters-v1/02-data-exploration/index.md
-    - Matplotlib vs Plotly: chapters-v1/matplotlib-vs-plotly.md
+    - YData Profiling Tutorial: supplementary-content/ydata/index.md
+    - Matplotlib vs Plotly: supplementary-content/matplotlib-vs-plotly.md
 
   ## old content
   # - Chapters:
@@ -148,6 +149,10 @@ nav:
     - Concept Taxonomy: learning-graph/concept-taxonomy.md
     - Quality Metrics: learning-graph/quality-metrics.md
     - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
+    - Book Metrics: learning-graph/book-metrics.md
+    - Chapter Metrics: learning-graph/chapter-metrics.md
+    - Diagram Details: learning-graph/diagram-details.md
+    - Diagram Table: learning-graph/diagram-table.md
 
   - Sample GenAI Prompts:
     - Introduction: prompts/index.md
@@ -159,10 +164,11 @@ nav:
     - Generate MicroSims: prompts/generate-microsims.md
     - Data Science Language Popularity: prompts/data-science-language-popularity.md
     - Data Science Workflow: prompts/data-science-workflow.md
-    - FAQ: prompts/faq.md
+    - FAQ: prompts/faqs.md
     - Glossary: prompts/glossary.md
     - Library Comparison: prompts/library-comparison-prompt.md
     - Quiz: prompts/quiz.md
+    - MicroSim: prompts/microsim.md
   - Frequently Asked Questions: faq.md
   - Glossary: glossary.md
   - How We Built This Site: how-we-built-this-site.md
@@ -177,6 +183,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   extra_css:
     - styles/custom.css
   logo: img/logo-192.png
@@ -199,7 +207,12 @@ theme:
 plugins:
   - search
   - social
-  - social_override # used to use the image in the metadata header
+hooks:
+  - hooks/mkdocs_serve_warning.py
+exclude_docs: |
+  **/TODO.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
 markdown_extensions:
   - md_in_html
   - attr_list

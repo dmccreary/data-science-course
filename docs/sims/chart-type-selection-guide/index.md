@@ -1,7 +1,7 @@
 ---
 title: Chart Type Selection Guide
 description: Follow a decision tree from what you want to show to the chart that fits your data, then practice on ten short data scenarios with immediate feedback.
-image: /sims/chart-type-selection-guide/chart-type-selection-guide.png
+image: sims/chart-type-selection-guide/chart-type-selection-guide.png
 og:image: /sims/chart-type-selection-guide/chart-type-selection-guide.png
 twitter:image: /sims/chart-type-selection-guide/chart-type-selection-guide.png
 social:

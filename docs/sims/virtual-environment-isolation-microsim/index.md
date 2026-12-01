@@ -1,7 +1,7 @@
 ---
 title: Virtual Environment Isolation MicroSim
 description: Interactive p5.js MicroSim for virtual environment isolation microsim.
-image: /sims/virtual-environment-isolation-microsim/virtual-environment-isolation-microsim.png
+image: sims/virtual-environment-isolation-microsim/virtual-environment-isolation-microsim.png
 og:image: /sims/virtual-environment-isolation-microsim/virtual-environment-isolation-microsim.png
 twitter:image: /sims/virtual-environment-isolation-microsim/virtual-environment-isolation-microsim.png
 social:

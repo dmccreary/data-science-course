@@ -1,7 +1,7 @@
 ---
 title: Feature Scaling Comparison MicroSim
 description: Compare a histogram and its summary statistics before and after min-max, standard, robust, and log scaling to see which methods change only the numbers and which change the shape.
-image: /sims/feature-scaling-comparison-microsim/feature-scaling-comparison-microsim.png
+image: sims/feature-scaling-comparison-microsim/feature-scaling-comparison-microsim.png
 og:image: /sims/feature-scaling-comparison-microsim/feature-scaling-comparison-microsim.png
 twitter:image: /sims/feature-scaling-comparison-microsim/feature-scaling-comparison-microsim.png
 social:

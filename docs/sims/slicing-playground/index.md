@@ -1,7 +1,7 @@
 ---
 title: Slicing Playground
 description: Type a row slice and a column slice for a 6 by 8 array to see which elements are selected, what shape the result has, and how a slice shares memory with the original array.
-image: /sims/slicing-playground/slicing-playground.png
+image: sims/slicing-playground/slicing-playground.png
 og:image: /sims/slicing-playground/slicing-playground.png
 twitter:image: /sims/slicing-playground/slicing-playground.png
 social:

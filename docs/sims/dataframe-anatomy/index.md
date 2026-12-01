@@ -1,7 +1,7 @@
 ---
 title: DataFrame Anatomy
 description: Point at or click the parts of a small pandas DataFrame to learn the names index, columns, row, column, cell, and values, and the code that returns each one.
-image: /sims/dataframe-anatomy/dataframe-anatomy.png
+image: sims/dataframe-anatomy/dataframe-anatomy.png
 og:image: /sims/dataframe-anatomy/dataframe-anatomy.png
 twitter:image: /sims/dataframe-anatomy/dataframe-anatomy.png
 social:

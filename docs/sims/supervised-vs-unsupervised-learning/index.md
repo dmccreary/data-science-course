@@ -1,7 +1,7 @@
 ---
 title: Supervised vs Unsupervised Learning
 description: Step through training data, training, and new data for a spam classifier and a customer clustering model side by side, and compare what each kind of learning is given, what it learns, and what it outputs.
-image: /sims/supervised-vs-unsupervised-learning/supervised-vs-unsupervised-learning.png
+image: sims/supervised-vs-unsupervised-learning/supervised-vs-unsupervised-learning.png
 og:image: /sims/supervised-vs-unsupervised-learning/supervised-vs-unsupervised-learning.png
 twitter:image: /sims/supervised-vs-unsupervised-learning/supervised-vs-unsupervised-learning.png
 social:

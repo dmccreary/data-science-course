@@ -1,7 +1,7 @@
 ---
 title: Data Science Environment Architecture
 description: Interactive p5.js MicroSim for data science environment architecture.
-image: /sims/data-science-environment-architecture/data-science-environment-architecture.png
+image: sims/data-science-environment-architecture/data-science-environment-architecture.png
 og:image: /sims/data-science-environment-architecture/data-science-environment-architecture.png
 twitter:image: /sims/data-science-environment-architecture/data-science-environment-architecture.png
 social:

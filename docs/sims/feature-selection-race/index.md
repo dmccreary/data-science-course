@@ -1,7 +1,7 @@
 ---
 title: Feature Selection Race
 description: Step forward selection, backward elimination, and stepwise selection through the same data, predict each next move from the cross-validated scores, and compare the features, score, and work of the three results.
-image: /sims/feature-selection-race/feature-selection-race.png
+image: sims/feature-selection-race/feature-selection-race.png
 og:image: /sims/feature-selection-race/feature-selection-race.png
 twitter:image: /sims/feature-selection-race/feature-selection-race.png
 social:

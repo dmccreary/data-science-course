@@ -1,7 +1,9 @@
 ---
 title: Introduction to Data Science with Python and AI
 description: An intelligent textbook for learning data science with Python and AI with a focus on interactive simulations.
-image: /img/cover.png
+image: img/cover.png
+social:
+   cards: false
 og:image: /img/cover.png
 twitter:image: /img/cover.png
 hide:

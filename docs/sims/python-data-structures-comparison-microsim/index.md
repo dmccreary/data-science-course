@@ -1,7 +1,7 @@
 ---
 title: Python Data Structures Comparison MicroSim
 description: Interactive p5.js MicroSim for python data structures comparison microsim.
-image: /sims/python-data-structures-comparison-microsim/python-data-structures-comparison-microsim.png
+image: sims/python-data-structures-comparison-microsim/python-data-structures-comparison-microsim.png
 og:image: /sims/python-data-structures-comparison-microsim/python-data-structures-comparison-microsim.png
 twitter:image: /sims/python-data-structures-comparison-microsim/python-data-structures-comparison-microsim.png
 social:

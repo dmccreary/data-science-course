@@ -1,7 +1,7 @@
 ---
 title: Bias-Variance Dartboard
 description: Compare four reference dartboards for low and high bias and variance, then set a model complexity, throw darts, and read the bias, variance, and total error measured from where the darts land.
-image: /sims/bias-variance-dartboard/bias-variance-dartboard.png
+image: sims/bias-variance-dartboard/bias-variance-dartboard.png
 og:image: /sims/bias-variance-dartboard/bias-variance-dartboard.png
 twitter:image: /sims/bias-variance-dartboard/bias-variance-dartboard.png
 social:

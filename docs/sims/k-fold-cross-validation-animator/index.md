@@ -1,7 +1,7 @@
 ---
 title: K-Fold Cross-Validation Animator
 description: Step through the rounds of K-fold cross-validation on 50 rows of data, see which fold is held out each time, and compare the score of each round with the mean of all K.
-image: /sims/k-fold-cross-validation-animator/k-fold-cross-validation-animator.png
+image: sims/k-fold-cross-validation-animator/k-fold-cross-validation-animator.png
 og:image: /sims/k-fold-cross-validation-animator/k-fold-cross-validation-animator.png
 twitter:image: /sims/k-fold-cross-validation-animator/k-fold-cross-validation-animator.png
 social:

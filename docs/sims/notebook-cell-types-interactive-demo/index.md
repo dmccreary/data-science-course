@@ -1,7 +1,7 @@
 ---
 title: Notebook Cell Types Interactive Demo
 description: Interactive p5.js MicroSim for notebook cell types interactive demo.
-image: /sims/notebook-cell-types-interactive-demo/notebook-cell-types-interactive-demo.png
+image: sims/notebook-cell-types-interactive-demo/notebook-cell-types-interactive-demo.png
 og:image: /sims/notebook-cell-types-interactive-demo/notebook-cell-types-interactive-demo.png
 twitter:image: /sims/notebook-cell-types-interactive-demo/notebook-cell-types-interactive-demo.png
 social:

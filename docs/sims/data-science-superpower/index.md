@@ -1,7 +1,7 @@
 ---
 title: Data Science Superpower
 description: An interactive hub-and-spoke concept map showing six data science superpowers radiating from a central core to real-world applications.
-image: /sims/data-science-superpower/data-science-superpower.png
+image: sims/data-science-superpower/data-science-superpower.png
 og:image: /sims/data-science-superpower/data-science-superpower.png
 twitter:image: /sims/data-science-superpower/data-science-superpower.png
 social:

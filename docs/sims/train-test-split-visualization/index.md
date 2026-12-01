@@ -1,7 +1,7 @@
 ---
 title: Train-Test Split Visualization
 description: Move a slider to split 100 rows of housing data into a training set and a test set, see which rows land on each side of the wall, and compare the model's score on rows it has seen with its score on rows it has not.
-image: /sims/train-test-split-visualization/train-test-split-visualization.png
+image: sims/train-test-split-visualization/train-test-split-visualization.png
 og:image: /sims/train-test-split-visualization/train-test-split-visualization.png
 twitter:image: /sims/train-test-split-visualization/train-test-split-visualization.png
 social:

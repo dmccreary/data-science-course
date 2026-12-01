@@ -1,7 +1,7 @@
 ---
 title: Box Plot Anatomy
 description: Hover over or click the seven numbered parts of a box plot of 21 quiz scores to read what each part means, its value in the data, and the pandas code that computes it.
-image: /sims/box-plot-anatomy/box-plot-anatomy.png
+image: sims/box-plot-anatomy/box-plot-anatomy.png
 og:image: /sims/box-plot-anatomy/box-plot-anatomy.png
 twitter:image: /sims/box-plot-anatomy/box-plot-anatomy.png
 social:

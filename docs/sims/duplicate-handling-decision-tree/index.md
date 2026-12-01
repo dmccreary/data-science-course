@@ -1,7 +1,7 @@
 ---
 title: Duplicate Handling Decision Tree
 description: Examine seven small tables that contain duplicates, follow a decision tree to the right strategy, and see what each pandas strategy does to the same rows.
-image: /sims/duplicate-handling-decision-tree/duplicate-handling-decision-tree.png
+image: sims/duplicate-handling-decision-tree/duplicate-handling-decision-tree.png
 og:image: /sims/duplicate-handling-decision-tree/duplicate-handling-decision-tree.png
 twitter:image: /sims/duplicate-handling-decision-tree/duplicate-handling-decision-tree.png
 social:

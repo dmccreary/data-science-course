@@ -1,7 +1,9 @@
 ---
 title: Two-Dice Sum Distribution
 description: Interactive simulation showing the probability distribution of the sum of two dice rolls
-image: pair-dice-sum-distribution.png
+image: sims/pair-dice-sum-distribution/pair-dice-sum-distribution.png
+social:
+   cards: false
 quality_score: 65
 hide:
   - toc

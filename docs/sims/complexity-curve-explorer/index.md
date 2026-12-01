@@ -1,7 +1,7 @@
 ---
 title: Complexity Curve Explorer
 description: Set the degree of a polynomial fit to noisy data, compare its training and test error, and judge where the model moves from underfitting through a sweet spot to overfitting.
-image: /sims/complexity-curve-explorer/complexity-curve-explorer.png
+image: sims/complexity-curve-explorer/complexity-curve-explorer.png
 og:image: /sims/complexity-curve-explorer/complexity-curve-explorer.png
 twitter:image: /sims/complexity-curve-explorer/complexity-curve-explorer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Visualization Design MicroSim
 description: Design your own chart of a restaurant tips dataset by choosing the chart type, the columns, a color grouping, and a title, and watch the preview, the Plotly Express code, and a design check update together.
-image: /sims/visualization-design-microsim/visualization-design-microsim.png
+image: sims/visualization-design-microsim/visualization-design-microsim.png
 og:image: /sims/visualization-design-microsim/visualization-design-microsim.png
 twitter:image: /sims/visualization-design-microsim/visualization-design-microsim.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: One-Hot Encoding Visualizer
 description: See what pd.get_dummies returns for a categorical column, switch drop_first and dtype, add a new category, and trace each row to the column that marks it.
-image: /sims/one-hot-encoding-visualizer/one-hot-encoding-visualizer.png
+image: sims/one-hot-encoding-visualizer/one-hot-encoding-visualizer.png
 og:image: /sims/one-hot-encoding-visualizer/one-hot-encoding-visualizer.png
 twitter:image: /sims/one-hot-encoding-visualizer/one-hot-encoding-visualizer.png
 social:

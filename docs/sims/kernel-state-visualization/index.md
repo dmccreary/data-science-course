@@ -1,7 +1,7 @@
 ---
 title: Kernel State Visualization
 description: Interactive p5.js MicroSim for kernel state visualization.
-image: /sims/kernel-state-visualization/kernel-state-visualization.png
+image: sims/kernel-state-visualization/kernel-state-visualization.png
 og:image: /sims/kernel-state-visualization/kernel-state-visualization.png
 twitter:image: /sims/kernel-state-visualization/kernel-state-visualization.png
 social:

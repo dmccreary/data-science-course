@@ -1,7 +1,7 @@
 ---
 title: Central Limit Theorem Simulator MicroSim
 description: Draw repeated samples from a normal, uniform, right-skewed, or bimodal population and compare the histogram of sample means with the normal curve that the central limit theorem predicts.
-image: /sims/central-limit-theorem-simulator-microsim/central-limit-theorem-simulator-microsim.png
+image: sims/central-limit-theorem-simulator-microsim/central-limit-theorem-simulator-microsim.png
 og:image: /sims/central-limit-theorem-simulator-microsim/central-limit-theorem-simulator-microsim.png
 twitter:image: /sims/central-limit-theorem-simulator-microsim/central-limit-theorem-simulator-microsim.png
 social:

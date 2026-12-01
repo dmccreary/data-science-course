@@ -3,7 +3,9 @@ title: Introduction to Data Science
 description: A data science superhero journey starts here with this fun intro chapter.
 generated_by: chapter-content-generator skill
 date: 2025-12-15
-image: /img/data-science-quest.jpg
+image: img/data-science-quest.jpg
+social:
+   cards: false
 og:image: /img/data-science-quest.jpg
 version: 0.03
 ---

@@ -1,7 +1,7 @@
 ---
 title: Array Shape Visualizer
 description: Type a new shape for an array of up to 12 numbers and see the same numbers laid out as a row, a table, or a stack of tables, with the NumPy error when the shape is impossible.
-image: /sims/array-shape-visualizer/array-shape-visualizer.png
+image: sims/array-shape-visualizer/array-shape-visualizer.png
 og:image: /sims/array-shape-visualizer/array-shape-visualizer.png
 twitter:image: /sims/array-shape-visualizer/array-shape-visualizer.png
 social:

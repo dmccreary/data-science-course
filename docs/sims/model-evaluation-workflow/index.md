@@ -1,7 +1,7 @@
 ---
 title: Model Evaluation Workflow
 description: Step through the ten-step model evaluation workflow on a real data set, see which scores exist at each step, and compare the honest order of operations with one that leaks the test data.
-image: /sims/model-evaluation-workflow/model-evaluation-workflow.png
+image: sims/model-evaluation-workflow/model-evaluation-workflow.png
 og:image: /sims/model-evaluation-workflow/model-evaluation-workflow.png
 twitter:image: /sims/model-evaluation-workflow/model-evaluation-workflow.png
 social:

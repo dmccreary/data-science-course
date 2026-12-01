@@ -1,7 +1,9 @@
 ---
 title: Data Science Programming Language Popularity
 description: Interactive line chart showing the popularity trends of programming languages used in data science from 2010-2025
-image: ds-prog-lang.png
+image: sims/ds-prog-lang/ds-prog-lang.png
+social:
+   cards: false
 quality_score: 78
 hide:
   - toc

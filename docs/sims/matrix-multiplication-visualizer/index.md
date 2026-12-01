@@ -1,7 +1,7 @@
 ---
 title: Matrix Multiplication Visualizer
 description: Step through the cells of a matrix product to see each one built from a row of A and a column of B, and compare it with element-wise multiplication.
-image: /sims/matrix-multiplication-visualizer/matrix-multiplication-visualizer.png
+image: sims/matrix-multiplication-visualizer/matrix-multiplication-visualizer.png
 og:image: /sims/matrix-multiplication-visualizer/matrix-multiplication-visualizer.png
 twitter:image: /sims/matrix-multiplication-visualizer/matrix-multiplication-visualizer.png
 social:

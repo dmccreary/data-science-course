@@ -1,7 +1,7 @@
 ---
 title: Lambda Tuning Playground
 description: Tune the regularization strength of a degree-10 polynomial model fitted with ridge, lasso, or elastic net, read the training and cross-validation scores and the coefficient sizes, and check the choice against the cross-validation best.
-image: /sims/lambda-tuning-playground/lambda-tuning-playground.png
+image: sims/lambda-tuning-playground/lambda-tuning-playground.png
 og:image: /sims/lambda-tuning-playground/lambda-tuning-playground.png
 twitter:image: /sims/lambda-tuning-playground/lambda-tuning-playground.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: VS Code Interface Tour
 description: Interactive p5.js MicroSim for vs code interface tour.
-image: /sims/vs-code-interface-tour/vs-code-interface-tour.png
+image: sims/vs-code-interface-tour/vs-code-interface-tour.png
 og:image: /sims/vs-code-interface-tour/vs-code-interface-tour.png
 twitter:image: /sims/vs-code-interface-tour/vs-code-interface-tour.png
 social:
