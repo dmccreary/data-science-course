@@ -4,6 +4,7 @@
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Deployed-green)](https://dmccreary.github.io/data-science-course/)
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-blue)](https://www.mkdocs.org/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
 
 This GitHub repo hosts an interactive online course on **AI-Based Data Science with Python** featuring comprehensive learning materials covered under a [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) license. The focus of the site is high-quality interactive MicroSims (interactive simulations), and hands-on exercises designed for high school and college students.  The site is designed to be quickly customized to your schools's needs.  
@@ -41,13 +42,15 @@ This 15-week course provides a comprehensive introduction to data science using 
    conda activate ds
    
    # Install required packages
-   pip install matplotlib pandas numpy mkdocs mkdocs-material
+   pip install matplotlib pandas numpy mkdocs mkdocs-material   # the established builder
+   pip install zensical                                         # the new one
    ```
 
 3. **Run development server**
    ```bash
    # Start local development server with live reload
    mkdocs serve
+   # or: zensical serve
    ```
    
    The site will be available at `http://localhost:8000`
@@ -56,6 +59,7 @@ This 15-week course provides a comprehensive introduction to data science using 
    ```bash
    # Generate static site files
    mkdocs build
+   # or: zensical build -s
    ```
 
 ## 📁 Project Structure
@@ -90,12 +94,11 @@ data-science-course/
 ```bash
 # Start development server
 mkdocs serve
+# or: zensical serve
 
 # Build static site
 mkdocs build
-
-# Deploy to GitHub Pages
-mkdocs gh-deploy
+# or: zensical build -s
 
 # Process concept data
 cd src/csv-to-json && python csv-to-json.py
@@ -104,10 +107,17 @@ cd src/csv-to-json && python csv-to-json.py
 cd src/line-plot && python line-plot.py
 ```
 
+### Deployment
+
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
+
 ## 🔧 Technologies Used
 
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Modern documentation theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[Python](https://www.python.org/)** - Programming language and examples
 - **[vis.js](https://visjs.org/)** - Interactive network visualizations
 - **[GitHub Pages](https://pages.github.com/)** - Static site hosting
@@ -172,6 +182,7 @@ This course is built with and inspired by many open source projects and educatio
 ### Core Technologies
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator created by Tom Christie
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Beautiful documentation theme by Martin Donath
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[Python](https://www.python.org/)** - Programming language by Python Software Foundation
 - **[vis.js](https://visjs.org/)** - Dynamic, browser based visualization library
 - **[GitHub Pages](https://pages.github.com/)** - Free static site hosting by GitHub
